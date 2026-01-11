@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #eaffea;
+    color: #222;
+}
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #000;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    color: greenyellow;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: greenyellow;
+}
+.section {
+    padding: 120px 60px;
+    text-align: center;
+}
+
+.home {
+    height: 100vh;
+    background: linear-gradient(135deg, greenyellow, #a8f0c6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: 40px;
+}
+
+.home span {
+    color: black;
+}
+
+.home p {
+    margin-top: 10px;
+    font-weight: 500;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 25px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.skill:hover {
+    background: green;
+    transform: scale(1.1);
+}
+.project {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+.contact {
+    background: greenyellow;
+}
+
+.contact a {
+    color: black;
+    font-weight: 600;
+    text-decoration: none;
+}
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+nav ul li a.active {
+    color: greenyellow;
+    border-bottom: 2px solid greenyellow;
+}
